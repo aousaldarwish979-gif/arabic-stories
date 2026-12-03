@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5efe3">
+  <title>حكايات — مكتبتك العربية</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Kufi+Arabic:wght@400;500;600;700&family=Noto+Naskh+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="الصفحة الرئيسية">
+      <span class="brand-mark">ح</span>
+      <span>حكايات</span>
+    </a>
+    <nav class="nav" aria-label="التنقل الرئيسي">
+      <button class="nav-link active" data-view="home">الرئيسية</button>
+      <button class="nav-link" data-view="favorites">المفضلة</button>
+    </nav>
+    <button class="icon-btn search-toggle" aria-label="البحث">⌕</button>
+  </header>
+
+  <main>
+    <section id="homeView">
+      <div class="hero">
+        <div>
+          <p class="eyebrow">مكتبتك الصغيرة</p>
+          <h1>أين تبدأ الحكاية؟</h1>
+        </div>
+        <label class="search-box">
+          <span aria-hidden="true">⌕</span>
+          <input id="searchInput" type="search" placeholder="ابحث عن قصة أو عنوان..." autocomplete="off">
+        </label>
+      </div>
+
+      <div class="categories" id="categoryList" aria-label="تصنيفات القصص"></div>
+      <div class="section-heading">
+        <h2 id="sectionTitle">قصص مختارة لك</h2>
+        <span id="storyCount"></span>
+      </div>
+      <div class="stories-grid" id="storiesGrid"></div>
+    </section>
+
+    <section id="readerView" class="reader-view" hidden>
+      <button class="back-btn" id="backBtn">→ العودة للمكتبة</button>
+      <article class="reader">
+        <header class="reader-header">
+          <div class="reader-meta"><span id="readerCategory"></span><span>•</span><span id="readerTime"></span></div>
+          <h1 id="readerTitle"></h1>
+          <p id="readerExcerpt"></p>
+        </header>
+        <div class="reading-toolbar">
+          <button id="fontDown" class="tool-btn" aria-label="تصغير الخط">أ-</button>
+          <button id="fontUp" class="tool-btn" aria-label="تكبير الخط">أ+</button>
+          <button id="readerFavorite" class="tool-btn favorite-btn" aria-label="إضافة للمفضلة">♡</button>
+        </div>
+        <div class="story-text" id="storyText"></div>
+      </article>
+    </section>
+  </main>
+
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
